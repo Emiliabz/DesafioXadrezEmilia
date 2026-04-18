@@ -1,50 +1,27 @@
-﻿# Desafio: Xadrez em C
+﻿# Desafio: Xadrez Em C
 
-ImplementaÃ§Ã£o do jogo de Xadrez em linguagem C com validaÃ§Ã£o de movimentos.
+Desafio de lÃ³gica em Python desenvolvido durante meus estudos em AnÃ¡lise e Desenvolvimento de Sistemas (ADS).
 
 ## ðŸŽ¯ DescriÃ§Ã£o
 
-Simulador de Xadrez com regras completas, validaÃ§Ã£o de movimentos legais, controle de turnos e interface de texto para partidas entre jogadores.
+ExercÃ­cio prÃ¡tico que implementa algoritmos para manipulaÃ§Ã£o de dados e estruturas em Python.
 
 ## ðŸ› ï¸ Tecnologias Utilizadas
 
-- **C** - Linguagem de programaÃ§Ã£o
-- **Estruturas de Dados** - RepresentaÃ§Ã£o do tabuleiro
-- **Algoritmos** - ValidaÃ§Ã£o de movimentos
+- **Python 3** - Linguagem de programaÃ§Ã£o
 
-## ðŸ“¦ CompilaÃ§Ã£o
+## ðŸš€ Como Executar
 
 `ash
-# Compilar o programa
-gcc -o xadrez xadrez.c
-
-# Compilar com debugging
-gcc -g -o xadrez xadrez.c
-`
-
-## ðŸš€ ExecuÃ§Ã£o
-
-`ash
-# Executar o jogo
-./xadrez
-
-# No Windows
-xadrez.exe
+python Desafio-Xadrez-em-C.py
 `
 
 ## ðŸ“‹ Funcionalidades
 
-- Tabuleiro 8x8 com todas as peÃ§as
-- Movimentos especÃ­ficos por tipo de peÃ§a
-- Sistema de turnos (brancas/pretas)
-- DetecÃ§Ã£o de xeque
-- DetecÃ§Ã£o de xeque-mate
-- Registro de jogadas em notaÃ§Ã£o algÃ©brica
-
-## ðŸ’¡ PeÃ§as
-
-- PeÃ£o, Torre, Cavalo, Bispo, Rainha, Rei
-- Movimentos legais respeitados
-- Captura de peÃ§as
+- ImplementaÃ§Ã£o do algoritmo solicitado
+- Entrada e processamento de dados
+- SaÃ­da formatada dos resultados
 
 ---
+
+*Desenvolvido por EmÃ­lia - Estudante de ADS*
